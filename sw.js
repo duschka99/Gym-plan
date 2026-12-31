@@ -1,5 +1,5 @@
 // Offline-Speicher der App. Bei Änderungen an index.html die Versionsnummer erhöhen.
-const CACHE = "gym-plan-v1";
+const CACHE = "gym-plan-v2";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
